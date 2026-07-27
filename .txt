@@ -1,0 +1,2 @@
+demo code vver1200
+tomorrow , verify the assembly layout and core layour by lattice position verification.
